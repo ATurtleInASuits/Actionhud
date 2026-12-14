@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "auctionhud",
+  "version": "${version}",
+  "name": "Auction HUD",
+  "description": "Client-side auction overlay: pick any item, set the price, time and a description, and show the timer, the top 3 bids and the item at the top of your screen. Bids are read from \"<name> paid you $...\" messages.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.auctionhud.AuctionHudClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
